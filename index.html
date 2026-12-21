@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maduka Ariyasiri | Senior DevOps Engineer</title>
+<meta name="description" content="Maduka Ariyasiri, Senior DevOps Engineer in the UK: hardware-in-the-loop test platforms, test robotics, CI/CD and embedded firmware.">
+<style>
+:root{--bg:#f6f4ef;--card:#fffdf8;--ink:#1c2024;--muted:#5d6670;--line:#dcd6c8;--accent:#0b6e5f;--tag:#e6efe9}
+@media (prefers-color-scheme:dark){:root{--bg:#12161a;--card:#191f24;--ink:#e8e6df;--muted:#9aa4ad;--line:#2b343c;--accent:#5fd0b8;--tag:#1f2d2b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;flex-wrap:wrap;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font:14px/1 ui-monospace,Menlo,Consolas,monospace}
+nav strong{margin-right:auto;letter-spacing:.04em}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{padding:72px 0 56px}
+.kicker{font:13px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px 0 20px;font-weight:400;letter-spacing:-.02em}
+.lead{font-size:20px;color:var(--muted);max-width:640px;margin:0}
+.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{font:14px/1 ui-monospace,Menlo,Consolas,monospace;padding:12px 18px;border:1px solid var(--accent);border-radius:4px}
+.btn.solid{background:var(--accent);color:var(--bg)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font:13px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px}
+.card h3{margin:0 0 8px;font-size:20px;font-weight:400;line-height:1.25}
+.card p{margin:0 0 14px;font-size:15.5px;color:var(--muted)}
+.where{font:12px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--accent);display:block;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font:12px/1 ui-monospace,Menlo,Consolas,monospace;background:var(--tag);padding:6px 8px;border-radius:3px}
+.job{display:grid;grid-template-columns:220px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.job b{font-weight:400;font-size:18px}
+.job small{display:block;color:var(--muted);font-size:14px}
+.job p{margin:0;color:var(--muted);font-size:16px}
+footer{padding:36px 0 60px;border-top:1px solid var(--line);color:var(--muted);font:13px/1.6 ui-monospace,Menlo,Consolas,monospace}
+@media (max-width:640px){.job{grid-template-columns:1fr;gap:6px}header{padding:48px 0 40px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+<strong>MADUKA ARIYASIRI</strong>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="https://github.com/maduka-ariyasiri">GitHub</a>
+</nav>
+
+<header>
+<span class="kicker">Senior DevOps Engineer · United Kingdom</span>
+<h1>I build the rigs, robots and pipelines that test hardware.</h1>
+<p class="lead">I work where software meets physical devices: hardware-in-the-loop test platforms, touch-test robotics, CI/CD and the firmware underneath. Before that I led embedded firmware teams on EV chargers, solar inverters and IoT systems.</p>
+<div class="btns">
+<a class="btn solid" href="#projects">See projects</a>
+<a class="btn" href="https://github.com/maduka-ariyasiri">github.com/maduka-ariyasiri</a>
+</div>
+</header>
+
+<section id="projects">
+<h2>Selected projects</h2>
+<div class="grid">
+
+<div class="card">
+<span class="where">Test platform</span>
+<h3>Hardware-in-the-loop system-test platform</h3>
+<p>Main implementer of the HWIL platform used to system-test touch IC products, serving engineering teams in the UK and China. Test rigs and robots run from the test framework and CI.</p>
+<div class="tags"><span>HWIL</span><span>Python</span><span>CI/CD</span><span>Test automation</span></div>
+</div>
+
+<div class="card">
+<span class="where">Robotics</span>
+<h3>Laser cutters converted into touch-test robots</h3>
+<p>Selected, sourced and converted large-format gantry machines for touch testing: added a Z-axis, stylus finger and multi-fixture support, plus camera-based calibration of the device origin.</p>
+<div class="tags"><span>Gantry robots</span><span>Calibration</span><span>Computer vision</span></div>
+</div>
+
+<div class="card">
+<span class="where">Robotics · Firmware</span>
+<h3>Small gantry robot, built from scratch</h3>
+<p>Designed and built a small-form-factor gantry robot with CNC-machined and 3D-printed mechanics, and extended the grblHAL firmware to add TMC sensorless homing.</p>
+<div class="tags"><span>grblHAL</span><span>C</span><span>TMC drivers</span><span>3D printing</span></div>
+</div>
+
+<div class="card">
+<span class="where">Legacy rescue</span>
+<h3>Keeping an unsupported precision robot in service</h3>
+<p>Migrated a high-precision test robot to a new PC and Python 3.9 after vendor support ended, avoiding a replacement, and brought its multi-point SNR tests into the test framework and CI.</p>
+<div class="tags"><span>Python 3.9</span><span>Migration</span><span>CI integration</span></div>
+</div>
+
+<div class="card">
+<span class="where">Firmware</span>
+<h3>Delta robot drift fix</h3>
+<p>Found and fixed a firmware fault that made delta robots drift at random away from the device under test, keeping them in test service for several years.</p>
+<div class="tags"><span>Firmware</span><span>Debugging</span><span>Delta robots</span></div>
+</div>
+
+<div class="card">
+<span class="where">IoT</span>
+<h3>Tea withering monitoring and control</h3>
+<p>Designed and deployed sensor arrays along withering troughs on a hill-country estate, reporting through a master node to a self-hosted ThingsBoard server at head office.</p>
+<div class="tags"><span>IoT</span><span>Sensors</span><span>ThingsBoard</span></div>
+</div>
+
+<div class="card">
+<span class="where">Embedded · Mobile</span>
+<h3>Smart weighing with face recognition</h3>
+<p>Led development of a weighing system that identifies workers by face and links an Android app to the scale over Bluetooth, while mentoring a junior engineer.</p>
+<div class="tags"><span>Android</span><span>Face recognition</span><span>Bluetooth</span></div>
+</div>
+
+<div class="card">
+<span class="where">Embedded</span>
+<h3>EV charger and hybrid inverter firmware</h3>
+<p>Led firmware development for EV charging systems, including MQTT communication and over-the-air updates, and for hybrid solar inverters, supervising two junior engineers.</p>
+<div class="tags"><span>Embedded C</span><span>MQTT</span><span>OTA</span><span>LTSpice</span></div>
+</div>
+
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Test and DevOps</h3><div class="tags"><span>CI/CD</span><span>HWIL test rigs</span><span>Test frameworks</span><span>pytest</span><span>Windows infrastructure</span></div></div>
+<div class="card"><h3>Software</h3><div class="tags"><span>Python</span><span>C</span><span>Android</span><span>MQTT</span><span>ThingsBoard</span></div></div>
+<div class="card"><h3>Hardware</h3><div class="tags"><span>Robotics</span><span>Motion control</span><span>Embedded firmware</span><span>PCB layout</span><span>LTSpice</span></div></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="job"><div><b>Senior DevOps Engineer</b><small>ESWIN · United Kingdom</small></div><p>Acting deputy to the DevOps lead. Builds and runs the test tooling, robots and CI that system-test touch IC products.</p></div>
+<div class="job"><div><b>Engineer</b><small>Malwatte Valley Plantations · Sri Lanka</small></div><p>IoT monitoring and smart weighing systems for tea estates, in a three-person team, supervising a junior engineer.</p></div>
+<div class="job"><div><b>Engineer</b><small>J Lanka · Sri Lanka</small></div><p>Led firmware for EV chargers and hybrid solar inverters; started in after-sales technical support.</p></div>
+<div class="job"><div><b>Education</b><small>BEng</small></div><p>Electronic and Electrical Engineering.</p></div>
+</section>
+
+<footer>
+<a href="https://github.com/maduka-ariyasiri">github.com/maduka-ariyasiri</a><br>
+Built as a single static page and hosted on GitHub Pages.
+</footer>
+</div>
+</body>
+</html>
